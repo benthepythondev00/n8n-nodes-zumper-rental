@@ -1,0 +1,14 @@
+{
+	"node": "n8n-nodes-zumper-rental.zumperRental",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["Data & Storage", "Sales"],
+	"resources": {
+		"credentialDocumentation": [
+			{ "url": "https://github.com/benthepythondev00/n8n-nodes-zumper-rental#credentials" }
+		],
+		"primaryDocumentation": [
+			{ "url": "https://github.com/benthepythondev00/n8n-nodes-zumper-rental#readme" }
+		]
+	}
+}

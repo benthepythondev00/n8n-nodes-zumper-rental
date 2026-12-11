@@ -1,0 +1,63 @@
+{
+	"name": "n8n-nodes-zumper-rental",
+	"version": "0.1.0",
+	"description": "n8n community node for Zumper rental listings API and rent-drop monitor: search US apartments, houses, condos, and rooms via Standby HTTP or scheduled change diffs.",
+	"license": "MIT",
+	"homepage": "https://github.com/benthepythondev00/n8n-nodes-zumper-rental#readme",
+	"keywords": [
+		"n8n-community-node-package",
+		"n8n",
+		"zumper",
+		"zumper-rental-scraper",
+		"zumper-api",
+		"rental-listings",
+		"apartments-for-rent",
+		"rent-change-monitor",
+		"real-estate-data",
+		"apify"
+	],
+	"author": {
+		"name": "benthepythondev",
+		"email": "236102368+benthepythondev00@users.noreply.github.com"
+	},
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/benthepythondev00/n8n-nodes-zumper-rental.git"
+	},
+	"scripts": {
+		"build": "n8n-node build",
+		"lint": "n8n-node lint",
+		"lint:fix": "n8n-node lint --fix",
+		"test": "n8n-node build && node --test test/*.test.js",
+		"release": "n8n-node release",
+		"prepublishOnly": "n8n-node prerelease"
+	},
+	"files": [
+		"dist",
+		"!dist/tsconfig.tsbuildinfo"
+	],
+	"n8n": {
+		"n8nNodesApiVersion": 1,
+		"strict": true,
+		"credentials": [
+			"dist/credentials/ZumperRentalApi.credentials.js"
+		],
+		"nodes": [
+			"dist/nodes/ZumperRental/ZumperRental.node.js"
+		]
+	},
+	"devDependencies": {
+		"@n8n/node-cli": "0.54.5",
+		"eslint": "9.32.0",
+		"prettier": "3.6.2",
+		"release-it": "^21.1.0",
+		"typescript": "5.9.2"
+	},
+	"peerDependencies": {
+		"n8n-workflow": "*"
+	},
+	"engines": {
+		"node": ">=22",
+		"npm": ">=10"
+	}
+}
